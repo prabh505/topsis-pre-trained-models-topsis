@@ -120,20 +120,6 @@ Based on TOPSIS multi-criteria evaluation considering **accuracy, inference time
 
 ---
 
-##  Graphical Analysis
-
-The following visual comparisons were generated:
-
-- TOPSIS score comparison across models  
-- Pearson correlation comparison across models  
-- Inference time comparison across models  
-- Prediction vs actual similarity plots  
-
-These graphs illustrate the **trade-off between accuracy and efficiency** and show why Para-MiniLM achieves the highest overall rank.
-
-All plots are saved in the `results/` directory.
-
----
 
 
 ##  Tools and Libraries Used
